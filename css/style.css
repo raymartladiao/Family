@@ -14,3 +14,13 @@ form{display:grid;gap:12px;max-width:520px}label{display:grid;gap:4px}
 dialog{max-width:92vw;border:0;background:var(--ivory)}dialog img{display:block;max-width:100%;max-height:72vh}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--beige)}.row span{flex:1}
 #menu{display:none}@media(max-width:760px){#menu{display:block}header nav{display:none;width:100%;flex-direction:column}header nav.open{display:flex}}
+
+/* Heritage design, all pages */
+body{background-image:radial-gradient(#b497682e 1px,transparent 1.5px);background-size:22px 22px;border-top:6px solid #49372B}
+header{background:#fffdf8;border-bottom:3px double #B49768}
+main>h1{text-align:center}
+main>h1::after{content:"◆";display:block;font-size:1rem;line-height:1;margin:18px auto 24px;width:220px;color:#B49768;background:linear-gradient(#B49768,#B49768) left/90px 1px no-repeat,linear-gradient(#B49768,#B49768) right/90px 1px no-repeat}
+.hero h1{text-align:left}.hero h1::after{content:none}
+main h2{border-bottom:1px solid #D8C9AF;padding-bottom:8px}
+.card,.masonry figure,.hero>img{background:#fff;padding:10px;border:1px solid #D8C9AF;outline:1px solid #B49768;outline-offset:-6px;box-shadow:0 10px 24px #49372b1f}
+footer{border-top:3px double #B49768;text-align:center}footer nav{justify-content:center}
